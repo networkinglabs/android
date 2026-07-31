@@ -13,3 +13,21 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+
+# Android Studio / Gradle
+/.idea/
+/.gradle/
+/.idea/**
+*.keystore
+/app/build/
+/build/
+/.cxx/
+.gradle/
+
+# OS files
+.DS_Store
+
+# IntelliJ
+*.iml
+
